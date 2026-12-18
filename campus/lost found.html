@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f8f5ff;
+            color: #34264d;
+        }
+
+        /* Navbar */
+        header {
+            background-color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 12px rgba(80, 50, 120, 0.08);
+        }
+
+        header h2 {
+            color: #7651a8;
+            font-size: 24px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #493466;
+            margin-left: 22px;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #a77be8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #e9dcff, #f7efff);
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #674394;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: #665777;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #8055b5;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #603b91;
+        }
+
+        /* About Section */
+        .about {
+            text-align: center;
+            padding: 65px 10%;
+        }
+
+        .about h2,
+        .items h2,
+        .report h2,
+        .contact h2 {
+            color: #7651a8;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+            color: #665777;
+        }
+
+        /* Items Section */
+        .items {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .items > p {
+            color: #766989;
+            margin-bottom: 35px;
+        }
+
+        .item-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            width: 260px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(100, 65, 140, 0.10);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card .emoji {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #7651a8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #766989;
+            margin: 8px 0;
+            font-size: 14px;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 7px 15px;
+            border-radius: 20px;
+            background-color: #eee3ff;
+            color: #7651a8;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* Report Section */
+        .report {
+            background-color: #eadeff;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .report p {
+            color: #665777;
+            margin-bottom: 25px;
+        }
+
+        /* Contact Section */
+        .contact {
+            text-align: center;
+            padding: 55px 20px;
+            background-color: #fff;
+        }
+
+        .contact p {
+            color: #665777;
+            margin: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #674394;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .item-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>Campus Lost & Found Hub</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#lost">Lost Items</a>
+            <a href="#found">Found Items</a>
+            <a href="#report">Report</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Lost Something on Campus?</h1>
+
+        <p>
+            Don't worry! We are here to help you find
+            your lost belongings.
+        </p>
+
+        <a href="#lost" class="btn">Explore Items</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+
+        <p>
+            Campus Lost & Found Hub is a student-friendly platform
+            created to help students find their lost belongings
+            and report items found around the campus.
+            Together, we can make our campus a better place.
+        </p>
+    </section>
+
+    <!-- Lost Items -->
+    <section class="items" id="lost">
+
+        <h2>Lost Items</h2>
+        <p>These items have been reported missing by students.</p>
+
+        <div class="item-container">
+
+            <div class="card">
+                <div class="emoji">👛</div>
+                <h3>Wallet</h3>
+                <p>Location: Library</p>
+                <p>Color: Black</p>
+                <span class="status">Lost</span>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🪪</div>
+                <h3>College ID Card</h3>
+                <p>Location: Main Block</p>
+                <p>Color: White and Blue</p>
+                <span class="status">Lost</span>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🎧</div>
+                <h3>Earphones</h3>
+                <p>Location: Cafeteria</p>
+                <p>Color: White</p>
+                <span class="status">Lost</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Found Items -->
+    <section class="items" id="found">
+
+        <h2>Found Items</h2>
+        <p>These belongings have been found on campus.</p>
+
+        <div class="item-container">
+
+            <div class="card">
+                <div class="emoji">🧴</div>
+                <h3>Water Bottle</h3>
+                <p>Location: Sports Ground</p>
+                <p>Color: Purple</p>
+                <span class="status">Found</span>
+            </div>
+
+            <div class="card">
+                <div class="emoji">📓</div>
+                <h3>Notebook</h3>
+                <p>Location: Classroom</p>
+                <p>Color: Pink</p>
+                <span class="status">Found</span>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🔑</div>
+                <h3>Keys</h3>
+                <p>Location: Parking Area</p>
+                <p>Color: Silver</p>
+                <span class="status">Found</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Report Section -->
+    <section class="report" id="report">
+
+        <h2>Report a Lost or Found Item</h2>
+
+        <p>
+            Have you lost something or found an item?
+            Help other students by reporting it.
+        </p>
+
+        <a href="mailto:campus@example.com" class="btn">
+            Report an Item
+        </a>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: campus@example.com</p>
+        <p>Location: University Campus</p>
+        <p>We are always happy to help students!</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Campus Lost & Found Hub</p>
+        <p>Helping Students Find What They Lost 💜</p>
+    </footer>
+
+</body>
+</html>
